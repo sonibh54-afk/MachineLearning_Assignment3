@@ -1,0 +1,2 @@
+svm_accuracy,cluster_mapped_accuracy,cluster_ARI,cluster_NMI,svm_cluster_disagreement_fraction
+0.8141,0.6577,0.4766777706069298,0.5712244334570246,0.2794

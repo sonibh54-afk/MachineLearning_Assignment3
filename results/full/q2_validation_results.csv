@@ -1,0 +1,7 @@
+condition,model,parameters,best_validation_accuracy
+clean,mlp,269715,0.5128
+clean,cnn,270666,0.789
+pixel,mlp,269715,0.5118
+pixel,cnn,270666,0.4318
+tile,mlp,269715,0.5014
+tile,cnn,270666,0.5854

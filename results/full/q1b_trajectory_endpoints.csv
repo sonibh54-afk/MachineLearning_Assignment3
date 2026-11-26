@@ -1,0 +1,3 @@
+epoch,clean_subset_acc,wrong_label_fit,clean_val_acc
+1,0.252112676056338,0.14285714285714285,0.203
+90,1.0,1.0,0.2292

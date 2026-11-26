@@ -1,0 +1,5 @@
+representation,dimension,validation_probe_accuracy
+ae_16,16,0.3226
+ae_64,64,0.3762
+ae_256,256,0.4538
+denoiser,256,0.4474

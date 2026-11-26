@@ -1,0 +1,5 @@
+input,accuracy
+clean,0.7819
+occluded,0.6358
+clean_AE_reconstruction,0.2936
+denoising_AE_reconstruction,0.2968
